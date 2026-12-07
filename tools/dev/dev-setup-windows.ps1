@@ -78,8 +78,8 @@ $script:Checksums = @{
     # Tree-sitter-stata grammar WASM v0.2.0
     TreeSitterGrammar = "a411fbcb8e6fe236bac2c4631f802185773f9f73ef1cfc78e29606042731b261"
 
-    # Sight language server v0.18.0
-    SightServer = "ebdc31b64b669fd1a63b6491edcfeebe2d9ba01c04820bf94caf448233c3a2d5"
+    # Sight language server v0.18.3
+    SightServer = "91351e76d789e905d7829217233bb5226275e4c9387bb3cefe58deec797cd443"
 }
 
 function Test-FileChecksum {
@@ -632,7 +632,7 @@ function Download-LanguageServerForDev {
     # but downloads go to Zed's work directory. We need to copy/download the server to the repo
     # so it can be found during dev testing.
 
-    $serverVersion = "v0.18.0"
+    $serverVersion = "v0.18.3"
     $serverDir = Join-Path $RepoRoot "sight-node-$serverVersion"
     $serverScript = Join-Path $serverDir "sight-server.js"
 
